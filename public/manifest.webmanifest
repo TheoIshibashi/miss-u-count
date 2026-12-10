@@ -1,0 +1,16 @@
+{
+  "name": "Alguns momentos...",
+  "short_name": "Momentos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f3f0",
+  "theme_color": "#f8f3f0",
+  "icons": [
+    {
+      "src": "/heart.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
