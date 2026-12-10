@@ -1,13 +1,15 @@
+
 {
   "name": "Alguns momentos...",
   "short_name": "Momentos",
-  "start_url": "/",
+  "start_url": "/miss-u-count/",
+  "scope": "/miss-u-count/",
   "display": "standalone",
   "background_color": "#f8f3f0",
   "theme_color": "#f8f3f0",
   "icons": [
     {
-      "src": "/heart.svg",
+      "src": "./heart.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
